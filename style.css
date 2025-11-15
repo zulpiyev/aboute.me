@@ -1,0 +1,216 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+li {
+    list-style: none;
+}
+a {
+    text-decoration: none;
+}
+.container {
+    max-width: 1140px;
+    width: 100%;
+    margin: 0 auto;
+    padding: 0 15px;
+}
+.nav {
+    background-color: #000000;
+    padding: 15px 0;
+    width: 100%;
+}
+
+.nav__logo {
+    font-family: Arial;
+    font-weight: 700;
+    font-size: 40px;
+    line-height: 100%;
+    color: #ffffff;
+}
+.nav__link {
+    font-family: Arial;
+    font-weight: 400;
+    font-size: 25px;
+    line-height: 100%;
+    color: white;
+}
+.nav__info {
+    display: flex;
+    gap: 400px;
+    align-items: center;
+}
+.nav__list {
+    display: flex;
+    gap: 79px;
+}
+.main{
+    width: 100%;
+}
+.header__section {
+    background-image: url(./img/headerbg.png);
+    height: 97vh;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+}
+
+.header__content{
+    display: flex;
+    flex-direction: column;
+}
+.header__title {
+    font-family: Arial;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 40px;
+    line-height: 100%;
+    color: black;
+    text-align: center;
+    margin-bottom: 45px;
+}
+.main__section__img{
+    width: 500px;
+    height: 600px;
+}
+.header__link {
+    font-family: Arial;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 35px;
+    line-height: 100%;
+    color: #000;
+    background: #ffffff;
+    width: 237px;
+    height: 57px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 10px;
+    margin: 0 auto;
+}
+.main__section {
+    background: #0e1c25;
+    padding: 30px 0;
+}
+.main__title {
+    font-family: Arial;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 40px;
+    line-height: 100%;
+    color: white;
+    text-align: center;
+}
+.main__content-title {
+    font-family: Arial;
+    font-weight: 400;
+    font-size: 35px;
+    line-height: 100%;
+    color: white;
+    margin-bottom: 64px;
+}
+.main__content-text {
+    font-family: Arial;
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 100%;
+    text-align: justify;
+    color: white;
+    width: 466px;
+    width: 100%;
+}
+.main__content{
+    display: flex;
+    justify-content: space-between;
+    gap: 106px;
+    align-items: center;
+    margin-top: 30px;
+}
+.footer{
+    background-color: black;
+    padding: 47px 0;
+}
+.footer__title{
+    font-family: Arial;
+    font-weight: 400;
+    font-size: 40px;
+    text-align: center;
+    color: white;
+    margin-bottom: 36px;
+}
+.footer__box{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.section__end{
+    background-color: #5C6B81;
+    padding: 43px 0;
+}
+.section__end-title{
+    font-family: Arial;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 40px;
+    text-align: center;
+    color: white; 
+    margin-bottom: 62px;
+}
+.section__end-box-card{
+    width: 312px;
+    height: 550px;
+    background-color: #B12B06;
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    border-radius: 10px;
+}
+.section__end-box-card-title{
+    font-family: Arial;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 20px;
+    color: white;   
+    width: 264px;
+    text-align: center;
+    margin-top: 20px;
+}
+.section__end-box-card-text{
+    font-family: Arial;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 14px;
+    text-align: center;
+    color: white;
+    margin-top: 21px;
+    width: 264px;
+    margin-bottom: 27px;
+}
+.section__end-box-card-btn{
+    font-family: Arial;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 20px;
+    color: black;
+    background-color: white;
+    width: 168px;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 10px;
+}
+.section__end-box{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
